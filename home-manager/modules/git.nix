@@ -16,6 +16,7 @@
       core.editor = "nvim";
       init.defaultBranch = "main";
       pull.ff = "only";
+      push.autoSetupRemote = true;
       user.email = "p1ng0ut@mailbox.org";
       user.name = "Robert Manigk";
     };
